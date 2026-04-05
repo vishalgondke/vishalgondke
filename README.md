@@ -8,7 +8,7 @@ I love building smart, scalable AI systems where multiple agents team up to solv
 
 - Python, JavaScript, TypeScript, Java  
 - AI Agents, LLM orchestration, Hugging Face, LangChain, Neo4j, MCP  
-- Backend frameworks: Flask, FastAPI, Django, NodeJS  
+- Backend frameworks: Flask, FastAPI, Django, NodeJS, Spring Boot  
 - Databases: MySQL, MongoDB, Vector DBs (FAISS, Pinecone)  
 - Automation tools: Selenium, Playwright, Jenkins, Docker, Kubernetes  
 - Cloud & DevOps: AWS, GCP, Docker, Kubernetes  
