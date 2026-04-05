@@ -20,5 +20,3 @@ I love building smart, scalable AI systems where multiple agents team up to solv
 
 ✉️ vishalgondke@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/vishal-gondke)
-
-Ready to build next-level AI together? 🚀
