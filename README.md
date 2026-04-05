@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there, I’m Vishal 👋
 
-<!--
-**vishalgondke/vishalgondke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I love building smart, scalable AI systems where multiple agents team up to solve real-world problems — mixing AI magic with automation and software engineering.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Core Strengths
+
+- Python, JavaScript, TypeScript, Java  
+- AI Agents, LLM orchestration, Hugging Face, LangChain, Neo4j, MCP  
+- Backend frameworks: Flask, FastAPI, Django, NodeJS  
+- Databases: MySQL, MongoDB, Vector DBs (FAISS, Pinecone)  
+- Automation tools: Selenium, Playwright, Jenkins, Docker, Kubernetes  
+- Cloud & DevOps: AWS, GCP, Docker, Kubernetes  
+- Agile tools: GitHub, Jira, Slack  
+
+---
+
+## 📬 Let’s connect!
+
+✉️ vishalgondke@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/vishal-gondke)
+
+Ready to build next-level AI together? 🚀
